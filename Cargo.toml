@@ -1,0 +1,9 @@
+[package]
+name = "ghrs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT"
+description = "整个 GitHub 太狗屎了，所以我用 Rust 重写了。然后发到了 GitHub。"
+repository = "https://github.com/K0meijiSatori/github-is-so-shit-i-rewrote-it-in-rust"
+publish = false
